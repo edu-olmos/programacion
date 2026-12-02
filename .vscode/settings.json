@@ -1,3 +1,32 @@
 {
-    "java.debug.settings.onBuildFailureProceed": true
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.project.sourcePaths": [
+        ".",
+        "java/10 - Estructura repetitiva while",
+        "java/11 - Estructura repetitiva for",
+        "java/12 - Estructura repetitiva do while",
+        "java/13 - Cadenas de caracteres en Java",
+        "java/14 - Declaración de una clase y definición de objetos.",
+        "java/15 - Declaración de métodos.",
+        "java/16 - Estructura de datos tipo vector.",
+        "java/17 - Vector (Tamaño de un vector)",
+        "java/18 - Vectores paralelos",
+        "java/19 - Vectores (mayor y menor elemento)",
+        "java/20 - Vectores (ordenamiento)",
+        "java/21 - Vectores (ordenamiento con vectores paralelos)",
+        "java/22 - Estructura de datos tipo matriz",
+        "java/23 - Matrices (cantidad de filas y columnas)",
+        "java/24 - Matrices y vectores paralelos",
+        "java/25 - Matrices irregulares",
+        "java/26 - Constructor de la clase",
+        "java/28 - Colaboración de clases",
+        "java/3 - Pasos para crear un programa",
+        "java/4 - Objetivos del curso y nociones básicas indispensables",
+        "java/5 - Errores sintácticos y lógicos",
+        "java/6 - Estructura de programación secuencial",
+        "java/7 - Estructuras condicionales simples y compuestas",
+        "java/8 - Estructuras condicionales anidadas",
+        "java/9 - Condiciones compuestas con operadores lógicos"
+    ],
+    "java.project.referencedLibraries": []
 }
